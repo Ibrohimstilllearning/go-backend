@@ -1,0 +1,23 @@
+# secrets / environment
+.env
+.env.*
+!.env.example
+
+# binary hasil build
+/go-backend
+/go-backend-test
+*.exe
+
+# log
+/logs/
+*.log
+
+# test / coverage
+*.test
+coverage.out
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
